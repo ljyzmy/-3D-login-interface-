@@ -1,0 +1,282 @@
+/* ============================================================
+   Design System · Global CSS Variables
+   Based on DESIGN_SYSTEM.md v2.0.0
+   Editorial × Engineering · 去 AI 味重构
+   ============================================================ */
+
+:root {
+  /* ===== Ink (主结构色：暖墨黑) ===== */
+  --color-ink-50:   #f5f5f4;
+  --color-ink-100:  #e7e5e4;
+  --color-ink-200:  #d6d3d1;
+  --color-ink-300:  #a8a29e;
+  --color-ink-400:  #78716c;
+  --color-ink-500:  #57534e;
+  --color-ink-600:  #44403c;
+  --color-ink-700:  #292524;
+  --color-ink-800:  #1c1917;
+  --color-ink-900:  #111111;
+
+  /* ===== Accent (深森林绿) ===== */
+  --color-accent-50:  #eef5f1;
+  --color-accent-100: #d4e6dc;
+  --color-accent-200: #a9ccb8;
+  --color-accent-300: #7eb295;
+  --color-accent-400: #4f8a6f;
+  --color-accent-500: #2f5d50;
+  --color-accent-600: #264a40;
+  --color-accent-700: #1d3830;
+  --color-accent-800: #142620;
+  --color-accent-900: #0b1614;
+
+  /* ===== Semantic Colors (去饱和) ===== */
+  --color-success-bg:    #e6f0e8;
+  --color-success:       #3a7d44;
+  --color-success-text:  #1f4527;
+
+  --color-warning-bg:    #faf3df;
+  --color-warning:       #a8741c;
+  --color-warning-text:  #6b4a10;
+
+  --color-error-bg:      #f4e3e0;
+  --color-error:         #a94438;
+  --color-error-text:    #6b2820;
+
+  --color-info-bg:       #e6ecef;
+  --color-info:          #2c4a5c;
+  --color-info-text:     #1a2d39;
+
+  /* ===== 中性色别名（按语义使用） ===== */
+  --bg-page:        var(--color-ink-50);
+  --bg-surface:     #ffffff;
+  --bg-sunken:      #ebe9e6;
+  --border-subtle:  var(--color-ink-100);
+  --border-default: var(--color-ink-200);
+  --border-strong:  var(--color-ink-300);
+  --text-primary:   var(--color-ink-900);
+  --text-secondary: var(--color-ink-600);
+  --text-tertiary:  var(--color-ink-400);
+  --text-disabled:  var(--color-ink-300);
+
+  /* ===== 旧变量映射（保持向后兼容） ===== */
+  --color-gray-0:   #ffffff;
+  --color-gray-50:  var(--color-ink-50);
+  --color-gray-100: var(--color-ink-100);
+  --color-gray-200: var(--color-ink-200);
+  --color-gray-300: var(--color-ink-300);
+  --color-gray-400: var(--color-ink-400);
+  --color-gray-500: var(--color-ink-500);
+  --color-gray-600: var(--color-ink-600);
+  --color-gray-700: var(--color-ink-700);
+  --color-gray-800: var(--color-ink-800);
+  --color-gray-900: var(--color-ink-900);
+  --color-gray-950: #050505;
+
+  --color-primary-50:  var(--color-accent-50);
+  --color-primary-100: var(--color-accent-100);
+  --color-primary-200: var(--color-accent-200);
+  --color-primary-300: var(--color-accent-300);
+  --color-primary-400: var(--color-accent-400);
+  --color-primary-500: var(--color-accent-500);
+  --color-primary-600: var(--color-accent-600);
+  --color-primary-700: var(--color-accent-700);
+  --color-primary-800: var(--color-accent-800);
+  --color-primary-900: var(--color-accent-900);
+
+  --color-success-light: var(--color-success-bg);
+  --color-success-dark:  var(--color-success-text);
+  --color-warning-light: var(--color-warning-bg);
+  --color-warning-dark:  var(--color-warning-text);
+  --color-error-light:   var(--color-error-bg);
+  --color-error-dark:    var(--color-error-text);
+  --color-info-light:    var(--color-info-bg);
+  --color-info-dark:     var(--color-info-text);
+
+  /* ===== Typography ===== */
+  --font-sans:  'Inter', 'Inter var', 'PingFang SC', 'Source Han Sans SC',
+                'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
+  --font-serif: 'Source Serif 4', 'Source Serif Pro', 'Newsreader',
+                'Songti SC', 'STSong', Georgia, serif;
+  --font-mono:  'JetBrains Mono', 'IBM Plex Mono', 'Fira Code',
+                'SF Mono', Consolas, monospace;
+
+  /* Type Scale (非二倍阶梯) */
+  --text-xs:      0.75rem;      /* 12px */
+  --text-sm:      0.8125rem;    /* 13px */
+  --text-base:    0.9375rem;    /* 15px */
+  --text-md:      1.0625rem;    /* 17px */
+  --text-lg:      1.1875rem;    /* 19px */
+  --text-xl:      1.375rem;     /* 22px */
+  --text-2xl:     1.625rem;     /* 26px */
+  --text-3xl:     2rem;         /* 32px */
+  --text-4xl:     2.5rem;       /* 40px */
+  --text-5xl:     3rem;         /* 旧值兼容 */
+  --text-6xl:     3.25rem;      /* 旧值兼容（display 52px） */
+  --text-display: 3.25rem;
+
+  /* Font Weight */
+  --font-regular:   400;
+  --font-normal:    400;
+  --font-medium:    500;
+  --font-semibold:  600;
+  --font-bold:      700;
+  --font-extrabold: 700;
+
+  /* Line Height */
+  --leading-none:    1;
+  --leading-tight:   1.2;
+  --leading-snug:    1.35;
+  --leading-normal:  1.55;
+  --leading-relaxed: 1.7;
+  --leading-loose:   2;
+
+  /* ===== Spacing ===== */
+  --space-0:    0;
+  --space-1:    0.25rem;
+  --space-2:    0.5rem;
+  --space-3:    0.75rem;
+  --space-3-5:  0.875rem;       /* 14px · 按钮内边距 */
+  --space-4:    1rem;
+  --space-4-5:  1.125rem;       /* 18px · 表单项 */
+  --space-5:    1.25rem;
+  --space-6:    1.5rem;
+  --space-7:    1.75rem;        /* 28px · 卡片内边距 */
+  --space-8:    2rem;
+  --space-9:    2.25rem;        /* 36px */
+  --space-10:   2.5rem;
+  --space-12:   3rem;
+  --space-14:   3.5rem;         /* 56px · 节间距 */
+  --space-16:   4rem;
+  --space-18:   4.5rem;
+  --space-20:   5rem;
+  --space-24:   6rem;
+  --space-32:   8rem;
+
+  /* ===== Border Radius ===== */
+  --radius-none: 0;
+  --radius-xs:   2px;
+  --radius-sm:   4px;
+  --radius-base: 4px;
+  --radius-md:   6px;
+  --radius-lg:   8px;
+  --radius-xl:   10px;
+  --radius-2xl:  10px;          /* 上限：原 24px → 10px */
+  --radius-3xl:  10px;          /* 上限：原 32px → 10px */
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+
+  /* ===== Shadow (极简) ===== */
+  --shadow-xs:   0 1px 1px 0 rgba(20, 19, 17, 0.04);
+  --shadow-sm:   0 1px 2px 0 rgba(20, 19, 17, 0.06),
+                 0 1px 1px 0 rgba(20, 19, 17, 0.04);
+  --shadow-base: 0 1px 2px 0 rgba(20, 19, 17, 0.06),
+                 0 1px 1px 0 rgba(20, 19, 17, 0.04);
+  --shadow-md:   0 4px 12px -2px rgba(20, 19, 17, 0.08),
+                 0 2px 4px  -2px rgba(20, 19, 17, 0.06);
+  --shadow-lg:   0 16px 32px -8px rgba(20, 19, 17, 0.12),
+                 0  4px  8px -4px rgba(20, 19, 17, 0.06);
+  --shadow-xl:   0 16px 32px -8px rgba(20, 19, 17, 0.14),
+                 0  4px  8px -4px rgba(20, 19, 17, 0.08);
+  --shadow-inner: none;
+  --shadow-none:  none;
+
+  /* 旧的按钮阴影 / glow / focus 已废弃，保留空别名以避免引用断裂 */
+  --shadow-btn-primary:        none;
+  --shadow-btn-primary-hover:  none;
+  --shadow-btn-primary-active: none;
+  --shadow-btn-ghost:          none;
+  --shadow-btn-ghost-hover:    none;
+  --shadow-glow-blue:          none;
+  --shadow-glow-purple:        none;
+  --shadow-glow-green:         none;
+  --shadow-glow-orange:        none;
+  --shadow-glow-red:           none;
+
+  /* ===== Animation ===== */
+  --duration-instant:  80ms;
+  --duration-fast:     120ms;
+  --duration-normal:   180ms;
+  --duration-moderate: 200ms;
+  --duration-slow:     240ms;
+  --duration-slower:   240ms;       /* 上限合并 */
+  --duration-slowest:  240ms;
+
+  --ease-linear:    linear;
+  --ease-in:        cubic-bezier(0.4, 0, 1, 1);
+  --ease-out:       cubic-bezier(0.2, 0, 0, 1);
+  --ease-in-out:    cubic-bezier(0.4, 0, 0.2, 1);
+  /* 弹性缓动已废弃，统一回退为 ease-out */
+  --ease-spring:    cubic-bezier(0.2, 0, 0, 1);
+  --ease-bounce:    cubic-bezier(0.2, 0, 0, 1);
+  --ease-appear:    cubic-bezier(0.2, 0, 0, 1);
+  --ease-disappear: cubic-bezier(0.4, 0, 1, 1);
+  --ease-smooth:    cubic-bezier(0.2, 0, 0, 1);
+
+  /* ===== Icon Sizes ===== */
+  --icon-xs:  12px;
+  --icon-sm:  14px;
+  --icon-md:  16px;
+  --icon-lg:  20px;
+  --icon-xl:  24px;
+  --icon-2xl: 32px;
+  --icon-3xl: 48px;
+
+  /* ===== Semantic Aliases ===== */
+  --color-bg:          var(--bg-page);
+  --color-bg-card:     var(--bg-surface);
+  --color-bg-sidebar:  #ffffff;
+  --color-text:        var(--text-secondary);
+  --color-heading:     var(--text-primary);
+  --color-caption:     var(--color-ink-500);
+  --color-border:      var(--border-default);
+  --color-divider:     var(--border-subtle);
+  --color-primary:     var(--color-ink-900);
+  --color-accent:      var(--color-accent-500);
+}
+
+/* ===== Dark Mode ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page:        #161513;
+    --bg-surface:     #1f1d1b;
+    --bg-sunken:      #100f0e;
+
+    --border-subtle:  #2a2825;
+    --border-default: #3a3734;
+    --border-strong:  #4d4945;
+
+    --text-primary:   #ededea;
+    --text-secondary: #a8a29e;
+    --text-tertiary:  #78716c;
+    --text-disabled:  #57534e;
+
+    --color-bg:       var(--bg-page);
+    --color-bg-card:  var(--bg-surface);
+    --color-bg-sidebar:#1f1d1b;
+    --color-text:     var(--text-secondary);
+    --color-heading:  var(--text-primary);
+    --color-caption:  var(--color-ink-400);
+    --color-border:   var(--border-default);
+    --color-divider:  var(--border-subtle);
+
+    /* 强调色在暗色下提亮一档 */
+    --color-accent-500: #4f8a6f;
+    --color-accent-600: #2f5d50;
+  }
+}
+
+/* ===== Reset ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+/* ===== Reduce Motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
